@@ -20,4 +20,4 @@ def predict_loan(application: loanapplication):
         "application_age":application.age,
         "decision":decision
     }
-    #we have to first train the ai for working of this loanapplication
+   #the application need to train then its works
